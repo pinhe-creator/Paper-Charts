@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: paper-charts
+    runtime: docker
+    plan: free
+    envVars:
+      # Set these in the Render dashboard (sync:false keeps them out of the repo).
+      # Use the SAME values locally so both share one persistent counter.
+      - key: UPSTASH_REDIS_REST_URL
+        sync: false
+      - key: UPSTASH_REDIS_REST_TOKEN
+        sync: false

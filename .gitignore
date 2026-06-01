@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+figure.pdf
+figure.png
+figure.svg
+.DS_Store
+counter.json
+counter.json.tmp

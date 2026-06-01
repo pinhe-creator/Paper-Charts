@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper Charts · 论文图表生成器</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=16">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <div>
+        <h1>Paper&nbsp;Charts</h1>
+        <p class="tagline" id="tagline">论文常用图表 · 在线填数据 · 出版级 matplotlib 图与可复现代码</p>
+      </div>
+      <button id="langToggle" class="lang-toggle">English</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="gallery-view">
+      <section id="gallery" class="gallery"></section>
+      <nav id="pager" class="pager" aria-label="pagination"></nav>
+    </div>
+
+    <section id="editor" class="editor hidden">
+      <button id="back" class="back">← 返回图表库</button>
+      <div class="editor-head">
+        <h2 id="editor-title"></h2>
+        <p id="editor-desc" class="muted"></p>
+      </div>
+
+      <div class="panes">
+        <div class="pane controls-pane">
+          <div class="pane-title" id="ct-controls">数据与样式</div>
+          <div id="controls"></div>
+          <button id="generate" class="primary">生成图表</button>
+        </div>
+
+        <div class="pane output-pane">
+          <div class="pane-title" id="ct-preview">预览</div>
+          <div id="preview" class="preview"><span class="muted">渲染中…</span></div>
+          <div class="downloads">
+            <span class="dl-label" id="dl-label">下载：</span>
+            <button class="dl" data-fmt="png">PNG</button>
+            <button class="dl" data-fmt="svg">SVG</button>
+            <button class="dl" data-fmt="pdf">PDF</button>
+            <button class="dl" data-fmt="eps">EPS</button>
+          </div>
+
+          <div class="code-head">
+            <span class="pane-title" id="ct-code">代码</span>
+            <button id="copy" class="copy">复制代码</button>
+          </div>
+          <div class="instructions" id="instructions"></div>
+          <pre id="code" class="code"></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span class="muted" id="disclaimer"></span>
+    <span class="muted" id="contact"></span>
+    <span class="muted" id="stats-note"></span>
+    <span class="muted" id="footer-note"></span>
+  </footer>
+
+  <script src="/app.js?v=16"></script>
+</body>
+</html>
